@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Capa a Capa · Impresión 3D</title>
+<meta name="claude:search" content="Página web de un estudio de impresión 3D. Ofrece imprimir archivos del cliente, diseño a medida y una pequeña tienda de piezas ya impresas. Incluye materiales, proceso y contacto. Aspecto limpio y técnico, similar a una web de taller maker o servicio de impresión 3D.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8edf1;--surface:#f6f8fa;--ink:#14212b;--muted:#4b5b68;--teal:#0f6b6b;--sun:#f2c230;--line:#c3ced7;--on-teal:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a21;--surface:#17252e;--ink:#e8eef2;--muted:#9fb0bc;--teal:#4fc3bd;--line:#2c3e4a;--on-teal:#0b1a1f}}
+:root[data-theme="dark"]{--bg:#101a21;--surface:#17252e;--ink:#e8eef2;--muted:#9fb0bc;--teal:#4fc3bd;--line:#2c3e4a;--on-teal:#0b1a1f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:16px;flex-wrap:wrap}
+.logo{font:800 1.25rem "Bricolage Grotesque",sans-serif;text-decoration:none}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:48px 0 72px}
+h1{font-size:clamp(2.4rem,6vw,4.3rem);font-weight:800;letter-spacing:-.025em}
+.hero p{max-width:46ch;color:var(--muted);font-size:1.15rem;margin:20px 0 28px}
+.btn{display:inline-block;background:var(--teal);color:var(--on-teal);padding:14px 24px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:8px}
+.stack svg{width:100%;height:auto;display:block}
+.stack .layer{opacity:0;animation:drop .35s ease-out forwards}
+@keyframes drop{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.stack .layer{animation:none;opacity:1}}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin-bottom:12px;letter-spacing:-.015em}
+.lead{color:var(--muted);max-width:56ch;margin:0 0 36px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px}
+.card h3{font-size:1.3rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--surface)}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line)}
+th{font-weight:600;background:var(--bg)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.steps li{counter-increment:s;border-top:4px solid var(--teal);padding-top:14px}
+.steps li::before{content:counter(s);font:800 2rem "Bricolage Grotesque",sans-serif;color:var(--teal);display:block}
+.steps b{display:block;margin:4px 0}
+.steps span{color:var(--muted)}
+.product{padding:0;overflow:hidden}
+.ph{aspect-ratio:4/3;background:repeating-linear-gradient(90deg,var(--line) 0 2px,transparent 2px 10px);display:grid;place-items:center;color:var(--muted);font-size:.9rem}
+.product div.info{padding:18px 22px 22px}
+.price{font-weight:700;color:var(--teal)}
+.contact{background:var(--teal);color:var(--on-teal);border-radius:14px;padding:48px 32px;text-align:center}
+.contact p{max-width:46ch;margin:0 auto 24px}
+.contact .btn{background:var(--sun);color:#14212b}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:820px){.hero,.grid3,.steps{grid-template-columns:1fr}.steps{gap:28px}nav a{margin:0 16px 0 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#inicio">Capa a Capa</a>
+  <nav><a href="#servicios">Servicios</a><a href="#materiales">Materiales</a><a href="#proceso">Proceso</a><a href="#tienda">Tienda</a><a href="#contacto">Contacto</a></nav>
+</header>
+
+<main id="inicio">
+<div class="hero">
+  <div>
+    <h1>Tu idea, impresa capa a capa.</h1>
+    <p>Imprimimos tus archivos 3D, diseñamos piezas a medida y hacemos realidad lo que imaginas. Desde un prototipo hasta una serie corta. Solo en Sitges y Sant Pere de Ribes.</p>
+    <a class="btn" href="#contacto">Pedir presupuesto</a><a class="btn alt" href="#tienda">Cómo pedirlo</a>
+  </div>
+  <div class="stack" aria-hidden="true"><svg id="stack" viewBox="0 0 400 360"></svg></div>
+</div>
+
+<section id="servicios">
+  <h2>Tres formas de trabajar con nosotros</h2>
+  <p class="lead">Elige la que encaje con lo que ya tienes: un archivo, una idea o nada más que una necesidad.</p>
+  <div class="grid3">
+    <div class="card"><h3>Imprimimos tu archivo</h3><p>Envíanos tu STL o 3MF y lo imprimimos con el material y el acabado que necesites. Revisamos el modelo antes de empezar.</p></div>
+    <div class="card"><h3>Diseño a medida</h3><p>Cuéntanos qué necesitas (un repuesto, un soporte, un regalo) y lo modelamos para ti, con pruebas hasta que encaje.</p></div>
+    <div class="card"><h3>Lo que imagines</h3><p>Mándanos una foto o una imagen hecha con IA de lo que quieres y lo convertimos en una pieza real.</p></div>
+  </div>
+</section>
+
+<section id="materiales">
+  <h2>Materiales</h2>
+  <p class="lead">Cada material tiene su punto fuerte. Si dudas, te aconsejamos según el uso de la pieza.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Material</th><th>Ideal para</th><th>Características</th></tr></thead>
+    <tbody>
+      <tr><td><b>PLA</b></td><td>Maquetas, decoración, prototipos</td><td>Fácil de imprimir, muchos colores, buen detalle</td></tr>
+      <tr><td><b>PETG</b></td><td>Piezas funcionales, uso exterior</td><td>Resistente, algo flexible, aguanta la humedad</td></tr>
+      <tr><td><b>TPU</b></td><td>Fundas, juntas, topes</td><td>Flexible y elástico</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="proceso">
+  <h2>Así funciona</h2>
+  <p class="lead">De tu mensaje a tu pieza, en cuatro pasos.</p>
+  <ol class="steps">
+    <li><b>Cuéntanos</b><span>Envía tu archivo o describe lo que necesitas.</span></li>
+    <li><b>Presupuesto</b><span>Te respondemos con precio y plazo.</span></li>
+    <li><b>Impresión</b><span>Imprimimos y revisamos la calidad.</span></li>
+    <li><b>Entrega</b><span>Entregamos en Sitges y Sant Pere de Ribes.</span></li>
+  </ol>
+</section>
+
+<section id="tienda">
+  <h2>Pídelo como lo imaginas</h2>
+  <p class="lead">No tenemos catálogo: cada pieza se hace por encargo. Solo tienes que escribirnos y enseñarnos qué quieres.</p>
+  <div class="grid3">
+    <div class="card"><h3>Escríbenos</h3><p>Mándanos un mensaje al 644 760 178 contándonos qué necesitas.</p></div>
+    <div class="card"><h3>Envía una foto</h3><p>Adjunta una foto de lo que quieres, o una imagen creada con IA. Con eso nos basta para entender tu idea.</p></div>
+    <div class="card"><h3>Te damos precio</h3><p>Te respondemos con el precio y el plazo, y si te encaja, empezamos a imprimir.</p></div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="contact">
+    <h2>¿Tienes algo en mente?</h2>
+    <p>Escríbenos con tu archivo o tu idea y te respondemos con un presupuesto sin compromiso. Trabajamos solo en Sitges y Sant Pere de Ribes (Barcelona).</p>
+    <a class="btn" href="https://wa.me/34644760178">Escríbenos al 644 760 178</a>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Capa a Capa. Impresión 3D a medida en Sitges y Sant Pere de Ribes.</footer>
+</div>
+
+<script>
+(function(){
+  var svg=document.getElementById('stack'),ns='http://www.w3.org/2000/svg',n=14,cx=200,w=130,h=65,t=18,base=300;
+  var tones=['#0f6b6b','#13807f','#f2c230'];
+  for(var i=0;i<n;i++){
+    var y=base-i*t,g=document.createElementNS(ns,'g');
+    g.setAttribute('class','layer');g.style.animationDelay=(i*0.12)+'s';
+    var c=i>=n-2?tones[2]:tones[i%2];
+    var top=[[cx,y-h],[cx+w,y],[cx,y+h],[cx-w,y]].map(function(p){return p.join(',')}).join(' ');
+    var l=[[cx-w,y],[cx,y+h],[cx,y+h+t],[cx-w,y+t]].map(function(p){return p.join(',')}).join(' ');
+    var r=[[cx+w,y],[cx,y+h],[cx,y+h+t],[cx+w,y+t]].map(function(p){return p.join(',')}).join(' ');
+    [[l,0.78],[r,0.6],[top,1]].forEach(function(s){
+      var p=document.createElementNS(ns,'polygon');p.setAttribute('points',s[0]);p.setAttribute('fill',c);
+      p.setAttribute('fill-opacity',s[1]);p.setAttribute('stroke','rgba(0,0,0,.25)');p.setAttribute('stroke-width','1');g.appendChild(p);
+    });
+    svg.appendChild(g);
+  }
+})();
+</script>
+</body>
+</html>
